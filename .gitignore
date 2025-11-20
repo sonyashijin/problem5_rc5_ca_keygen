@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Simulation outputs
+sim_build/
+*.vvp
+*.vcd
+*.fst
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.DS_Store
